@@ -1,0 +1,5 @@
+[build]
+output = "hello_remocom"
+flags = ["-Wall", "-Wextra", "-std=c11", "-Isrc"]
+sources = ["src/main.c", "src/greeting.c"]
+headers = ["src/greeting.h"]
